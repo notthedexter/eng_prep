@@ -32,7 +32,9 @@ def _get_gemini_client() -> genai.Client:
     api_key = os.getenv("GEMINI_API_KEY", "").strip()
     if not api_key:
         raise SpeechServiceError("GEMINI_API_KEY is not configured.")
-    return genai.Client(api_key=api_key)
+    # The Live models and Gemini 3.x TTS are served only on the v1beta API.
+    # google-genai 3.x defaults to v1, so ask for v1beta explicitly.
+    return genai.Client(api_key=api_key, http_options={"api_version": "v1beta"})
 
 
 def _decode_to_pcm(audio_bytes: bytes) -> bytes:
