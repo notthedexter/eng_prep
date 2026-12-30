@@ -1,0 +1,1842 @@
+[
+  {
+    "id": "cafe-order",
+    "level": 1,
+    "lesson": 1,
+    "unit_title": "Everyday requests",
+    "cefr": "A2",
+    "place": "Cafe",
+    "title": "Ordering food",
+    "setting": "a busy cafe",
+    "character": "friendly server",
+    "goal": "Order food and a drink and ask the price.",
+    "register_note": "Polite and casual-friendly; \"I want\" sounds direct.",
+    "opening_line": "Hi there! What can I get for you today?",
+    "hints": [
+      "Could I have ...?",
+      "How much is that?",
+      "No, that's all, thanks."
+    ],
+    "warmup": [
+      {
+        "question": "What is the best way to order?",
+        "options": [
+          "Could I have a coffee, please?",
+          "Give me coffee.",
+          "I demand a coffee."
+        ],
+        "answer": "Could I have a coffee, please?",
+        "why": "\"Could I have ..., please?\" is polite and natural in a cafe. \"Give me\" and \"I demand\" sound too direct or rude."
+      },
+      {
+        "question": "You didn't hear the price. What should you say?",
+        "options": [
+          "Sorry, could you say that again?",
+          "What?",
+          "Repeat."
+        ],
+        "answer": "Sorry, could you say that again?",
+        "why": "\"Sorry, could you say that again?\" politely asks someone to repeat. \"What?\" or \"Repeat.\" sounds abrupt."
+      }
+    ],
+    "max_turns": 4,
+    "objectives": [
+      "I can order food and a drink politely.",
+      "I can ask how much something costs.",
+      "I can finish my order clearly."
+    ],
+    "phrases": [
+      {
+        "function": "Ordering",
+        "phrase": "Could I have a coffee, please?"
+      },
+      {
+        "function": "Asking the price",
+        "phrase": "How much is that?"
+      },
+      {
+        "function": "Asking to repeat",
+        "phrase": "Sorry, could you say that again?"
+      },
+      {
+        "function": "Finishing",
+        "phrase": "No, that's all, thanks."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "order",
+        "meaning": "tell the server what you want"
+      },
+      {
+        "word": "to go",
+        "meaning": "take the food away with you"
+      },
+      {
+        "word": "medium / large",
+        "meaning": "sizes for a drink"
+      },
+      {
+        "word": "that's all",
+        "meaning": "you don't want anything else"
+      },
+      {
+        "word": "change",
+        "meaning": "money returned after you pay"
+      }
+    ],
+    "model_dialogue": [
+      {
+        "role": "character",
+        "text": "Hi there! What can I get for you today?"
+      },
+      {
+        "role": "learner",
+        "text": "Hello. Could I have a coffee and a sandwich, please?"
+      },
+      {
+        "role": "character",
+        "text": "Sure. A coffee and a sandwich. Anything else?"
+      },
+      {
+        "role": "learner",
+        "text": "How much is that? ... No, that's all, thanks."
+      }
+    ],
+    "tips": [
+      "Start your order with \"Could I have ...?\". \"I want\" sounds too direct in a cafe.",
+      "If you don't hear the price, say \"Sorry, could you say that again?\""
+    ],
+    "review_checklist": [
+      "I ordered politely with \"Could I have ...?\".",
+      "I asked for the price.",
+      "I said \"please\" and \"thank you\".",
+      "I finished the order clearly."
+    ]
+  },
+  {
+    "id": "directions",
+    "level": 1,
+    "lesson": 2,
+    "unit_title": "Everyday requests",
+    "cefr": "A2",
+    "place": "Street",
+    "title": "Asking for directions",
+    "setting": "a busy street near the train station",
+    "character": "helpful passer-by who is walking their dog",
+    "goal": "Ask a stranger for directions to the train station, repeat back one detail to check, and thank them.",
+    "register_note": "Polite and simple; start with \"Excuse me\" and use \"please\" and \"thank you\".",
+    "opening_line": "Oh, hello! You look a little lost. Can I help you?",
+    "hints": [
+      "Excuse me, could you tell me the way to ...?",
+      "Sorry, did you say ...?",
+      "Thank you so much for your help."
+    ],
+    "warmup": [
+      {
+        "question": "What is the best way to start asking a stranger for directions?",
+        "options": [
+          "Excuse me, could you tell me the way to the station?",
+          "Hey, station where?",
+          "Tell me the station."
+        ],
+        "answer": "Excuse me, could you tell me the way to the station?",
+        "why": "\"Excuse me, could you tell me the way to ...?\" gets a stranger's attention politely. The other options sound rude or too direct."
+      },
+      {
+        "question": "You didn't catch the street name. What is the best way to check?",
+        "options": [
+          "Sorry, did you say King Street?",
+          "What?",
+          "Speak louder."
+        ],
+        "answer": "Sorry, did you say King Street?",
+        "why": "Repeating back what you heard with \"Sorry, did you say ...?\" checks politely and confirms the name."
+      }
+    ],
+    "max_turns": 4,
+    "objectives": [
+      "I can ask a stranger for directions politely.",
+      "I can repeat back key details to check I understood.",
+      "I can thank someone and say goodbye."
+    ],
+    "phrases": [
+      {
+        "function": "Starting politely",
+        "phrase": "Excuse me, could you tell me the way to ...?"
+      },
+      {
+        "function": "Checking",
+        "phrase": "Sorry, did you say ...?"
+      },
+      {
+        "function": "Asking again",
+        "phrase": "Sorry, could you say that again, please?"
+      },
+      {
+        "function": "Closing",
+        "phrase": "Thank you so much for your help."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "go straight on",
+        "meaning": "continue in the same direction"
+      },
+      {
+        "word": "turn left / right",
+        "meaning": "change direction at the corner"
+      },
+      {
+        "word": "opposite",
+        "meaning": "on the other side of the road"
+      },
+      {
+        "word": "crossroads",
+        "meaning": "a place where two roads cross"
+      },
+      {
+        "word": "five minutes on foot",
+        "meaning": "the time it takes to walk there"
+      }
+    ],
+    "model_dialogue": [
+      {
+        "role": "character",
+        "text": "Oh, hello! You look a little lost. Can I help you?"
+      },
+      {
+        "role": "learner",
+        "text": "Yes, please. Excuse me, could you tell me the way to the train station?"
+      },
+      {
+        "role": "character",
+        "text": "Of course! Go straight on and turn left at the crossroads. It's opposite the big supermarket."
+      },
+      {
+        "role": "learner",
+        "text": "Sorry, did you say opposite the supermarket? Thank you so much!"
+      }
+    ],
+    "tips": [
+      "Start with \"Excuse me\" before asking a stranger a question.",
+      "Repeat the important words back to check you understood, then thank the person."
+    ],
+    "review_checklist": [
+      "I started with \"Excuse me\".",
+      "I asked for directions politely.",
+      "I repeated back one detail to check.",
+      "I thanked the person at the end."
+    ]
+  },
+  {
+    "id": "shop-return",
+    "level": 1,
+    "lesson": 3,
+    "unit_title": "Everyday requests",
+    "cefr": "A2",
+    "place": "Shop",
+    "title": "Changing an item in a shop",
+    "setting": "a clothes shop",
+    "character": "helpful shop assistant",
+    "goal": "Explain that an item does not fit, ask for a different size, and ask about a refund if needed.",
+    "register_note": "Polite and friendly; explain the problem first, then make the request.",
+    "opening_line": "Hi there! Are you looking for something, or can I help you with something you bought?",
+    "hints": [
+      "I bought this ... and it's too small.",
+      "Could I try a larger size, please?",
+      "Could I have a refund instead?"
+    ],
+    "warmup": [
+      {
+        "question": "What is the best way to explain the problem?",
+        "options": [
+          "I bought this jacket yesterday, but it's too small.",
+          "This is wrong.",
+          "You sold me the wrong size."
+        ],
+        "answer": "I bought this jacket yesterday, but it's too small.",
+        "why": "Explaining calmly what you bought and why it doesn't fit is polite and clear. Blaming the shop sounds rude."
+      },
+      {
+        "question": "You want your money back. What is the best way to ask?",
+        "options": [
+          "Could I have a refund, please?",
+          "Give me my money.",
+          "I want cash now."
+        ],
+        "answer": "Could I have a refund, please?",
+        "why": "\"Could I have a refund, please?\" is polite and natural. The other options sound demanding."
+      }
+    ],
+    "max_turns": 4,
+    "objectives": [
+      "I can explain the problem with an item politely.",
+      "I can ask for a different size or a refund.",
+      "I can answer questions about when I bought it."
+    ],
+    "phrases": [
+      {
+        "function": "Explaining",
+        "phrase": "I bought this ... yesterday, and it's too ..."
+      },
+      {
+        "function": "Requesting",
+        "phrase": "Could I try a larger size, please?"
+      },
+      {
+        "function": "Asking for a refund",
+        "phrase": "Could I have a refund instead?"
+      },
+      {
+        "function": "Closing",
+        "phrase": "Thanks for your help."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "receipt",
+        "meaning": "the paper that shows you paid for something"
+      },
+      {
+        "word": "refund",
+        "meaning": "money returned to you when you return an item"
+      },
+      {
+        "word": "exchange",
+        "meaning": "give back one thing and get another"
+      },
+      {
+        "word": "too tight",
+        "meaning": "fitting too closely; uncomfortable"
+      },
+      {
+        "word": "try on",
+        "meaning": "put clothes on to see if they fit"
+      }
+    ],
+    "model_dialogue": [
+      {
+        "role": "character",
+        "text": "Hi there! Can I help you with something?"
+      },
+      {
+        "role": "learner",
+        "text": "Yes, please. I bought this jacket yesterday, but it's too small. Could I try a larger size?"
+      },
+      {
+        "role": "character",
+        "text": "Of course. Here's a medium. Would you like to try it on?"
+      },
+      {
+        "role": "learner",
+        "text": "Thank you. And if it doesn't fit, could I have a refund instead?"
+      }
+    ],
+    "tips": [
+      "Explain the problem calmly before asking for what you want.",
+      "\"Could I ...?\" and \"Would it be possible ...?\" are polite ways to ask for an exchange or a refund."
+    ],
+    "review_checklist": [
+      "I explained the problem clearly.",
+      "I asked for a different size or a refund politely.",
+      "I answered the assistant's questions.",
+      "I thanked the assistant."
+    ]
+  },
+  {
+    "id": "new-flatmate",
+    "level": 1,
+    "lesson": 4,
+    "unit_title": "Everyday requests",
+    "cefr": "A2",
+    "place": "Flat",
+    "title": "Meeting a new flatmate",
+    "setting": "a shared kitchen in a student flat",
+    "character": "friendly flatmate who has just moved in",
+    "goal": "Introduce yourself, find out about your new flatmate, and agree on one shared rule.",
+    "register_note": "Friendly and informal, but polite; ask questions and make suggestions instead of giving orders.",
+    "opening_line": "Hi! You must be my new flatmate. I'm Sam. Nice to meet you!",
+    "hints": [
+      "Nice to meet you too. I'm ...",
+      "What do you ...?",
+      "How about we take turns ...?"
+    ],
+    "warmup": [
+      {
+        "question": "Someone says \"Nice to meet you\". What is the best reply?",
+        "options": [
+          "Nice to meet you too! I'm Alex.",
+          "OK.",
+          "Who are you?"
+        ],
+        "answer": "Nice to meet you too! I'm Alex.",
+        "why": "Replying \"Nice to meet you too\" and giving your name is friendly and natural."
+      },
+      {
+        "question": "You want to suggest sharing the cleaning. What is the best way to say it?",
+        "options": [
+          "How about we take turns cleaning the kitchen?",
+          "You clean the kitchen.",
+          "The kitchen must be clean."
+        ],
+        "answer": "How about we take turns cleaning the kitchen?",
+        "why": "\"How about we ...?\" suggests a plan together. Giving orders to a new flatmate sounds unfriendly."
+      }
+    ],
+    "max_turns": 5,
+    "objectives": [
+      "I can introduce myself and ask simple questions.",
+      "I can suggest an idea using \"How about ...?\".",
+      "I can agree on a shared rule with a flatmate."
+    ],
+    "phrases": [
+      {
+        "function": "Introducing yourself",
+        "phrase": "Nice to meet you too. I'm ..."
+      },
+      {
+        "function": "Asking",
+        "phrase": "What do you like to do in your free time?"
+      },
+      {
+        "function": "Suggesting",
+        "phrase": "How about we take turns ...?"
+      },
+      {
+        "function": "Agreeing",
+        "phrase": "That sounds good to me."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "take turns",
+        "meaning": "do something one after the other"
+      },
+      {
+        "word": "chores",
+        "meaning": "small jobs at home like cleaning or washing up"
+      },
+      {
+        "word": "move in",
+        "meaning": "start living in a new home"
+      },
+      {
+        "word": "get on with",
+        "meaning": "have a friendly relationship with"
+      },
+      {
+        "word": "house rules",
+        "meaning": "agreements about living together"
+      }
+    ],
+    "model_dialogue": [
+      {
+        "role": "character",
+        "text": "Hi! You must be my new flatmate. I'm Sam. Nice to meet you!"
+      },
+      {
+        "role": "learner",
+        "text": "Nice to meet you too! I'm Alex. How about we take turns cleaning the kitchen?"
+      },
+      {
+        "role": "character",
+        "text": "Good idea. I can do Mondays and Thursdays. What about you?"
+      },
+      {
+        "role": "learner",
+        "text": "That sounds good. I'll do the weekends. What do you like to do in your free time?"
+      }
+    ],
+    "tips": [
+      "Use \"Nice to meet you too\" and give your name when someone introduces themselves.",
+      "Suggest plans with \"How about we ...?\". It sounds friendly, not bossy."
+    ],
+    "review_checklist": [
+      "I introduced myself and replied politely.",
+      "I asked the flatmate a question.",
+      "I suggested a rule with \"How about ...?\".",
+      "I agreed or responded to the flatmate's idea."
+    ]
+  },
+  {
+    "id": "extension-request",
+    "level": 2,
+    "lesson": 1,
+    "unit_title": "Campus & services",
+    "cefr": "B1",
+    "place": "Office",
+    "title": "Asking a lecturer for an extension",
+    "setting": "office hour",
+    "character": "busy but fair lecturer",
+    "goal": "Ask for a two-day extension and give a reason.",
+    "register_note": "Formal and respectful; request, don't announce.",
+    "opening_line": "Come in. What can I do for you?",
+    "hints": [
+      "I was wondering if ...",
+      "The reason is ...",
+      "Would it be possible to ...?"
+    ],
+    "warmup": [
+      {
+        "question": "How should you ask your lecturer for more time?",
+        "options": [
+          "I was wondering if I could have two more days.",
+          "I need two more days.",
+          "I'll send it on Friday, OK?"
+        ],
+        "answer": "I was wondering if I could have two more days.",
+        "why": "\"I was wondering if I could...\" politely makes a request instead of demanding or announcing a new deadline."
+      },
+      {
+        "question": "The lecturer says no. What is the best reply?",
+        "options": [
+          "I understand. Is there any part I could submit later?",
+          "That's not fair.",
+          "Whatever, fine."
+        ],
+        "answer": "I understand. Is there any part I could submit later?",
+        "why": "Acknowledging the decision calmly and asking for a smaller option stays respectful and constructive."
+      }
+    ],
+    "max_turns": 5,
+    "objectives": [
+      "I can make a polite formal request to a lecturer.",
+      "I can give a clear reason for my request.",
+      "I can respond calmly to an answer I don't expect."
+    ],
+    "phrases": [
+      {
+        "function": "Requesting",
+        "phrase": "I was wondering if I could ..."
+      },
+      {
+        "function": "Giving a reason",
+        "phrase": "The reason is that ..."
+      },
+      {
+        "function": "Asking politely",
+        "phrase": "Would it be possible to ...?"
+      },
+      {
+        "function": "Responding to a refusal",
+        "phrase": "I understand. Is there any part I could submit later?"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "extension",
+        "meaning": "extra time to finish an assignment"
+      },
+      {
+        "word": "deadline",
+        "meaning": "the latest time work must be handed in"
+      },
+      {
+        "word": "assignment",
+        "meaning": "work given by a teacher or lecturer"
+      },
+      {
+        "word": "reason",
+        "meaning": "why something happened"
+      },
+      {
+        "word": "submit",
+        "meaning": "hand in your work"
+      }
+    ],
+    "model_dialogue": [
+      {
+        "role": "character",
+        "text": "Come in. What can I do for you?"
+      },
+      {
+        "role": "learner",
+        "text": "Good morning. I was wondering if I could have a two-day extension for my essay. The reason is that I was ill this week."
+      },
+      {
+        "role": "character",
+        "text": "I see. Do you have a medical note?"
+      },
+      {
+        "role": "learner",
+        "text": "Yes, I can send it today. Would it be possible to submit on Friday instead?"
+      }
+    ],
+    "tips": [
+      "Use \"I was wondering if I could ...\" and \"Would it be possible to ...?\" for formal requests.",
+      "Give one clear reason, then wait for the answer."
+    ],
+    "review_checklist": [
+      "I made my request politely.",
+      "I gave a clear reason.",
+      "I responded calmly to the lecturer.",
+      "I stayed formal throughout."
+    ]
+  },
+  {
+    "id": "pharmacy-visit",
+    "level": 2,
+    "lesson": 2,
+    "unit_title": "Campus & services",
+    "cefr": "B1",
+    "place": "Pharmacy",
+    "title": "At the pharmacy",
+    "setting": "a local pharmacy",
+    "character": "calm and helpful pharmacist",
+    "goal": "Describe your symptoms, ask for advice, and understand how to take the medicine.",
+    "register_note": "Polite and clear; describe your symptoms, don't demand medicine.",
+    "opening_line": "Good morning. How can I help you today?",
+    "hints": [
+      "I've had a ... for ...",
+      "Could you recommend something for ...?",
+      "How often should I take it?"
+    ],
+    "warmup": [
+      {
+        "question": "What is the best way to describe a sore throat?",
+        "options": [
+          "I've had a sore throat for three days.",
+          "My throat hurts, give me medicine.",
+          "I am sick."
+        ],
+        "answer": "I've had a sore throat for three days.",
+        "why": "Saying what the problem is and how long you've had it helps the pharmacist. Asking for medicine directly sounds demanding."
+      },
+      {
+        "question": "How should you ask for a recommendation?",
+        "options": [
+          "Could you recommend something for a headache?",
+          "What should I take?",
+          "Give me the strongest pills."
+        ],
+        "answer": "Could you recommend something for a headache?",
+        "why": "\"Could you recommend something for ...?\" is polite and gets useful advice."
+      }
+    ],
+    "max_turns": 5,
+    "objectives": [
+      "I can describe my symptoms and how long I've had them.",
+      "I can ask for a recommendation politely.",
+      "I can ask how to take medicine and check I understood."
+    ],
+    "phrases": [
+      {
+        "function": "Describing symptoms",
+        "phrase": "I've had a ... for ... days."
+      },
+      {
+        "function": "Asking for advice",
+        "phrase": "Could you recommend something for ...?"
+      },
+      {
+        "function": "Asking about medicine",
+        "phrase": "How often should I take it?"
+      },
+      {
+        "function": "Checking",
+        "phrase": "So, one tablet twice a day, is that right?"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "symptoms",
+        "meaning": "signs of illness, like a cough or fever"
+      },
+      {
+        "word": "sore throat",
+        "meaning": "pain in your throat"
+      },
+      {
+        "word": "prescription",
+        "meaning": "a doctor's note allowing you to buy medicine"
+      },
+      {
+        "word": "tablet",
+        "meaning": "a small pill of medicine"
+      },
+      {
+        "word": "twice a day",
+        "meaning": "two times every day"
+      }
+    ],
+    "model_dialogue": [
+      {
+        "role": "character",
+        "text": "Good morning. How can I help you today?"
+      },
+      {
+        "role": "learner",
+        "text": "Hello. I've had a sore throat and a headache for three days. Could you recommend something for it?"
+      },
+      {
+        "role": "character",
+        "text": "Of course. These tablets are good for sore throats. Take one every four hours after food."
+      },
+      {
+        "role": "learner",
+        "text": "So, one every four hours after food. Is that right? Thank you."
+      }
+    ],
+    "tips": [
+      "Say what the problem is and how long you have had it. It helps the pharmacist give the right advice.",
+      "Repeat the instructions back to check you understood."
+    ],
+    "review_checklist": [
+      "I described my symptoms clearly.",
+      "I said how long I've had them.",
+      "I asked for advice politely.",
+      "I checked the instructions at the end."
+    ]
+  },
+  {
+    "id": "faulty-laptop",
+    "level": 2,
+    "lesson": 3,
+    "unit_title": "Campus & services",
+    "cefr": "B1",
+    "place": "Repair desk",
+    "title": "Returning a faulty laptop",
+    "setting": "a computer shop's repair desk",
+    "character": "patient but busy repair technician",
+    "goal": "Explain what is wrong with the laptop, ask what can be done, and agree on a repair or replacement.",
+    "register_note": "Polite and assertive; state the facts, then make a request.",
+    "opening_line": "Hi, welcome to the repair desk. What's the problem with your laptop?",
+    "hints": [
+      "The battery ... since ...",
+      "Would it be possible to ...?",
+      "How long will it take?"
+    ],
+    "warmup": [
+      {
+        "question": "What is the best way to describe the fault?",
+        "options": [
+          "The battery stops charging after about ten minutes.",
+          "It's broken.",
+          "Your shop sold me a bad laptop."
+        ],
+        "answer": "The battery stops charging after about ten minutes.",
+        "why": "Describing exactly what happens helps the technician. \"It's broken\" is too vague, and blaming the shop is rude."
+      },
+      {
+        "question": "You want a replacement laptop. What is the most polite way to ask?",
+        "options": [
+          "Would it be possible to get a replacement?",
+          "Give me a new one.",
+          "I want a new laptop now."
+        ],
+        "answer": "Would it be possible to get a replacement?",
+        "why": "\"Would it be possible to ...?\" is a polite, formal way to ask for something you are entitled to."
+      }
+    ],
+    "max_turns": 5,
+    "objectives": [
+      "I can describe a fault with specific details.",
+      "I can ask politely for a repair or replacement.",
+      "I can ask about time and next steps."
+    ],
+    "phrases": [
+      {
+        "function": "Describing the fault",
+        "phrase": "The battery stops charging after about ten minutes."
+      },
+      {
+        "function": "Requesting",
+        "phrase": "Would it be possible to get a replacement?"
+      },
+      {
+        "function": "Asking about time",
+        "phrase": "How long will the repair take?"
+      },
+      {
+        "function": "Closing",
+        "phrase": "Could you send me a message when it's ready?"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "faulty",
+        "meaning": "not working correctly"
+      },
+      {
+        "word": "warranty",
+        "meaning": "a promise from the shop to repair or replace a product"
+      },
+      {
+        "word": "replacement",
+        "meaning": "a new item that takes the place of a faulty one"
+      },
+      {
+        "word": "repair",
+        "meaning": "fix something that is broken"
+      },
+      {
+        "word": "receipt",
+        "meaning": "proof that you bought the item"
+      }
+    ],
+    "model_dialogue": [
+      {
+        "role": "character",
+        "text": "Hi, welcome to the repair desk. What's the problem with your laptop?"
+      },
+      {
+        "role": "learner",
+        "text": "Hello. The battery stops charging after about ten minutes, and it only started happening last week."
+      },
+      {
+        "role": "character",
+        "text": "I see. Do you have your receipt? It's still under warranty."
+      },
+      {
+        "role": "learner",
+        "text": "Yes, here it is. Would it be possible to get a replacement? How long would that take?"
+      }
+    ],
+    "tips": [
+      "Give specific details (what happens, when it started). It speeds up the repair.",
+      "For complaints, stay calm: describe the facts, then ask \"Would it be possible to ...?\""
+    ],
+    "review_checklist": [
+      "I described the fault clearly.",
+      "I answered the technician's questions.",
+      "I asked politely for a repair or replacement.",
+      "I asked about time or next steps."
+    ]
+  },
+  {
+    "id": "study-group",
+    "level": 2,
+    "lesson": 4,
+    "unit_title": "Campus & services",
+    "cefr": "B1",
+    "place": "Library",
+    "title": "Inviting a classmate to study",
+    "setting": "a university library",
+    "character": "friendly classmate who is studying for the same exam",
+    "goal": "Invite the classmate to study together, suggest a time and place, and agree on what to prepare.",
+    "register_note": "Friendly and informal but polite; make suggestions, don't give orders.",
+    "opening_line": "Hey! Are you also preparing for the economics exam on Friday?",
+    "hints": [
+      "Would you like to study together?",
+      "How about meeting at ...?",
+      "Shall we ...?"
+    ],
+    "warmup": [
+      {
+        "question": "What is the best way to invite a classmate to study?",
+        "options": [
+          "Would you like to study together this week?",
+          "You must study with me.",
+          "We study together."
+        ],
+        "answer": "Would you like to study together this week?",
+        "why": "\"Would you like to ...?\" gives the other person a choice and sounds friendly."
+      },
+      {
+        "question": "You want to suggest a time and place. What is the best way to say it?",
+        "options": [
+          "How about meeting in the library on Wednesday at four?",
+          "Come to the library at four.",
+          "I'll be in the library."
+        ],
+        "answer": "How about meeting in the library on Wednesday at four?",
+        "why": "\"How about meeting ...?\" makes a clear, friendly suggestion. The other options sound like orders or statements."
+      }
+    ],
+    "max_turns": 5,
+    "objectives": [
+      "I can invite someone and make a suggestion.",
+      "I can agree or say no politely to a time.",
+      "I can agree on what each person will prepare."
+    ],
+    "phrases": [
+      {
+        "function": "Inviting",
+        "phrase": "Would you like to study together?"
+      },
+      {
+        "function": "Suggesting",
+        "phrase": "How about meeting at ...?"
+      },
+      {
+        "function": "Agreeing",
+        "phrase": "That works for me."
+      },
+      {
+        "function": "Deciding tasks",
+        "phrase": "Shall I prepare the notes for chapter two?"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "revise",
+        "meaning": "study again to prepare for an exam"
+      },
+      {
+        "word": "chapter",
+        "meaning": "one part of a book"
+      },
+      {
+        "word": "notes",
+        "meaning": "short summaries you write while studying"
+      },
+      {
+        "word": "That works for me",
+        "meaning": "that time or plan is good for me"
+      },
+      {
+        "word": "exam",
+        "meaning": "a formal test at the end of a course"
+      }
+    ],
+    "model_dialogue": [
+      {
+        "role": "character",
+        "text": "Hey! Are you also preparing for the economics exam on Friday?"
+      },
+      {
+        "role": "learner",
+        "text": "Yes, I am! Would you like to study together? How about meeting in the library on Wednesday at four?"
+      },
+      {
+        "role": "character",
+        "text": "Wednesday works for me. Should we split the chapters?"
+      },
+      {
+        "role": "learner",
+        "text": "Good idea. Shall I prepare the notes for chapters one and two?"
+      }
+    ],
+    "tips": [
+      "Use \"Would you like to ...?\" for invitations and \"How about ...?\" for suggestions.",
+      "Say \"That works for me\" or \"Sorry, I can't. What about ...?\" to respond politely."
+    ],
+    "review_checklist": [
+      "I invited the classmate politely.",
+      "I suggested a time and place.",
+      "I responded to the classmate's idea.",
+      "I agreed on who prepares what."
+    ]
+  },
+  {
+    "id": "group-disagreement",
+    "level": 3,
+    "lesson": 1,
+    "unit_title": "Working with others",
+    "cefr": "B2",
+    "place": "Study room",
+    "title": "Disagreeing in a group project",
+    "setting": "study room",
+    "character": "confident teammate who wants to do the whole presentation as a long video",
+    "goal": "Disagree politely and agree on a compromise.",
+    "register_note": "Collaborative; acknowledge the idea before disagreeing.",
+    "opening_line": "I've decided we should just make one long video. Sounds good, right?",
+    "hints": [
+      "I see your point, but ...",
+      "What if we ...?",
+      "Could we meet halfway?"
+    ],
+    "warmup": [
+      {
+        "question": "How should you disagree with your teammate's plan?",
+        "options": [
+          "I like the idea, but I'm worried about the time.",
+          "That's a bad idea.",
+          "No way."
+        ],
+        "answer": "I like the idea, but I'm worried about the time.",
+        "why": "Acknowledging the idea first and explaining your concern keeps group work collaborative."
+      },
+      {
+        "question": "How can you suggest a compromise?",
+        "options": [
+          "How about a short video and a live demo?",
+          "We're doing it my way.",
+          "Do what you want."
+        ],
+        "answer": "How about a short video and a live demo?",
+        "why": "\"How about...?\" invites discussion and combines ideas from both teammates."
+      }
+    ],
+    "max_turns": 5,
+    "objectives": [
+      "I can disagree with a teammate politely.",
+      "I can suggest an alternative and a compromise.",
+      "I can agree on a plan together."
+    ],
+    "phrases": [
+      {
+        "function": "Acknowledging",
+        "phrase": "I see your point, but ..."
+      },
+      {
+        "function": "Suggesting",
+        "phrase": "What if we ...?"
+      },
+      {
+        "function": "Compromising",
+        "phrase": "Could we meet halfway?"
+      },
+      {
+        "function": "Agreeing",
+        "phrase": "That sounds fair to me."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "compromise",
+        "meaning": "an agreement where both sides give up something"
+      },
+      {
+        "word": "teammate",
+        "meaning": "someone you work with in a group"
+      },
+      {
+        "word": "presentation",
+        "meaning": "a talk given to a group"
+      },
+      {
+        "word": "live demo",
+        "meaning": "showing something working in real time"
+      },
+      {
+        "word": "meet halfway",
+        "meaning": "each side gives up a little to agree"
+      }
+    ],
+    "model_dialogue": [
+      {
+        "role": "character",
+        "text": "I've decided we should just make one long video. Sounds good, right?"
+      },
+      {
+        "role": "learner",
+        "text": "I see your point, but I'm worried about the time. What if we made a short video and a live demo?"
+      },
+      {
+        "role": "character",
+        "text": "Hmm, a live demo? That could be risky."
+      },
+      {
+        "role": "learner",
+        "text": "Could we meet halfway? A ten-minute video and a short live demo at the end."
+      }
+    ],
+    "tips": [
+      "Acknowledge the idea with \"I see your point, but ...\" before disagreeing.",
+      "Offer a solution with \"What if we ...?\" or \"Could we meet halfway?\""
+    ],
+    "review_checklist": [
+      "I acknowledged the teammate's idea first.",
+      "I explained my concern politely.",
+      "I suggested a compromise.",
+      "We agreed on a plan."
+    ]
+  },
+  {
+    "id": "deadline-negotiation",
+    "level": 3,
+    "lesson": 2,
+    "unit_title": "Working with others",
+    "cefr": "B2",
+    "place": "Meeting room",
+    "title": "Negotiating a deadline",
+    "setting": "a project meeting room",
+    "character": "focused project manager who wants the report on Friday",
+    "goal": "Explain the difficulty, propose a realistic alternative, and agree on a new deadline.",
+    "register_note": "Professional and constructive; explain before you disagree, and propose options.",
+    "opening_line": "Thanks for coming. The client report is due on Friday. Can you make it?",
+    "hints": [
+      "I understand the deadline is ..., but ...",
+      "What if we ...?",
+      "Would you be open to ...?"
+    ],
+    "warmup": [
+      {
+        "question": "Friday isn't realistic. What is the best way to say so?",
+        "options": [
+          "I understand Friday is the deadline, but the data isn't ready yet.",
+          "Friday is impossible.",
+          "No, I can't."
+        ],
+        "answer": "I understand Friday is the deadline, but the data isn't ready yet.",
+        "why": "Acknowledge the deadline first, then explain the problem. Short refusals sound negative and give no reason."
+      },
+      {
+        "question": "What is the best way to propose an alternative?",
+        "options": [
+          "What if we deliver the main report on Friday and the appendix on Monday?",
+          "We'll do it next week.",
+          "You should change the deadline."
+        ],
+        "answer": "What if we deliver the main report on Friday and the appendix on Monday?",
+        "why": "\"What if we ...?\" offers a concrete solution that respects both needs. The other options are announcements or orders."
+      }
+    ],
+    "max_turns": 5,
+    "objectives": [
+      "I can explain a problem with a deadline without sounding negative.",
+      "I can propose a realistic alternative.",
+      "I can agree on a compromise and confirm next steps."
+    ],
+    "phrases": [
+      {
+        "function": "Acknowledging",
+        "phrase": "I understand the deadline is Friday, but ..."
+      },
+      {
+        "function": "Proposing",
+        "phrase": "What if we deliver the main report on Friday ...?"
+      },
+      {
+        "function": "Asking for flexibility",
+        "phrase": "Would you be open to a short extension?"
+      },
+      {
+        "function": "Confirming",
+        "phrase": "So we agree that ... is due on ..."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "deadline",
+        "meaning": "the latest time something must be finished"
+      },
+      {
+        "word": "appendix",
+        "meaning": "extra material at the end of a report"
+      },
+      {
+        "word": "deliver",
+        "meaning": "hand over the finished work"
+      },
+      {
+        "word": "realistic",
+        "meaning": "possible to achieve in practice"
+      },
+      {
+        "word": "extension",
+        "meaning": "extra time to finish something"
+      }
+    ],
+    "model_dialogue": [
+      {
+        "role": "character",
+        "text": "Thanks for coming. The client report is due on Friday. Can you make it?"
+      },
+      {
+        "role": "learner",
+        "text": "I understand the deadline is Friday, but the data from the interviews isn't ready yet. What if we deliver the main report on Friday and the appendix on Monday?"
+      },
+      {
+        "role": "character",
+        "text": "Hmm. The client really wants everything by Friday."
+      },
+      {
+        "role": "learner",
+        "text": "Would you be open to a short extension? We could send a draft on Thursday so you can check it."
+      }
+    ],
+    "tips": [
+      "Use \"I understand ..., but ...\" to disagree without sounding negative.",
+      "Offer a concrete option with \"What if we ...?\" instead of just saying no."
+    ],
+    "review_checklist": [
+      "I acknowledged the original deadline.",
+      "I explained the problem clearly.",
+      "I proposed an alternative.",
+      "I agreed on a final plan."
+    ]
+  },
+  {
+    "id": "peer-feedback",
+    "level": 3,
+    "lesson": 3,
+    "unit_title": "Working with others",
+    "cefr": "B2",
+    "place": "Study room",
+    "title": "Giving feedback on a draft",
+    "setting": "a study room, reviewing a partner's essay draft",
+    "character": "classmate who has written a first draft and is nervous about feedback",
+    "goal": "Give one positive point and one suggestion politely, and agree on a change.",
+    "register_note": "Supportive and constructive; praise first, then suggest, using \"I noticed\" or \"You might\".",
+    "opening_line": "Here's my essay draft. Be honest, is it terrible?",
+    "hints": [
+      "I really liked ...",
+      "One thing you might ...",
+      "Have you thought about ...?"
+    ],
+    "warmup": [
+      {
+        "question": "What is the best way to start giving feedback?",
+        "options": [
+          "I really liked your introduction. It's clear and interesting.",
+          "Your introduction is boring.",
+          "It's OK, I guess."
+        ],
+        "answer": "I really liked your introduction. It's clear and interesting.",
+        "why": "Starting with a genuine positive point makes feedback easier to accept. The other options are negative or unhelpful."
+      },
+      {
+        "question": "How can you suggest a change politely?",
+        "options": [
+          "One thing you might change is the conclusion. It repeats the introduction.",
+          "You should rewrite the conclusion.",
+          "The conclusion is bad."
+        ],
+        "answer": "One thing you might change is the conclusion. It repeats the introduction.",
+        "why": "\"One thing you might change is ...\" is a gentle, specific suggestion. \"You should\" sounds like an order."
+      }
+    ],
+    "max_turns": 5,
+    "objectives": [
+      "I can give a specific positive comment.",
+      "I can suggest an improvement without sounding harsh.",
+      "I can respond to the writer's questions and agree on a change."
+    ],
+    "phrases": [
+      {
+        "function": "Praising",
+        "phrase": "I really liked ... It's clear and interesting."
+      },
+      {
+        "function": "Suggesting",
+        "phrase": "One thing you might change is ..."
+      },
+      {
+        "function": "Offering an idea",
+        "phrase": "Have you thought about ...?"
+      },
+      {
+        "function": "Responding",
+        "phrase": "That's a fair point. I'll try that."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "draft",
+        "meaning": "an early version of a piece of writing"
+      },
+      {
+        "word": "conclusion",
+        "meaning": "the last part of an essay that sums up the ideas"
+      },
+      {
+        "word": "specific",
+        "meaning": "clear and exact, not general"
+      },
+      {
+        "word": "constructive",
+        "meaning": "helpful and intended to improve something"
+      },
+      {
+        "word": "repeat",
+        "meaning": "say the same thing again"
+      }
+    ],
+    "model_dialogue": [
+      {
+        "role": "character",
+        "text": "Here's my essay draft. Be honest, is it terrible?"
+      },
+      {
+        "role": "learner",
+        "text": "Not at all! I really liked your introduction. It's clear and interesting. One thing you might change is the conclusion, because it repeats the introduction."
+      },
+      {
+        "role": "character",
+        "text": "Oh, I see what you mean. How would you change it?"
+      },
+      {
+        "role": "learner",
+        "text": "Have you thought about ending with a question or a recommendation? That would make it stronger."
+      }
+    ],
+    "tips": [
+      "Start with something you genuinely liked. Be specific, not just \"It's good\".",
+      "Use \"One thing you might ...\" or \"Have you thought about ...?\" to soften suggestions."
+    ],
+    "review_checklist": [
+      "I started with a specific positive point.",
+      "I made one clear suggestion politely.",
+      "I answered the writer's question.",
+      "I agreed on a change."
+    ]
+  },
+  {
+    "id": "flatmate-rent",
+    "level": 3,
+    "lesson": 4,
+    "unit_title": "Working with others",
+    "cefr": "B2",
+    "place": "Living room",
+    "title": "Sorting out a misunderstanding",
+    "setting": "a shared living room in a flat",
+    "character": "flatmate who thinks you paid the rent late and is annoyed",
+    "goal": "Clarify what happened, explain your side calmly, and agree on how to avoid the problem next time.",
+    "register_note": "Calm and non-blaming; use \"I\" statements and ask questions before accusing.",
+    "opening_line": "Hey, can we talk? The landlord said our rent was late this month. I thought you were paying it.",
+    "hints": [
+      "Actually, I think there's been a misunderstanding ...",
+      "I understand why you're ...",
+      "How can we make sure ...?"
+    ],
+    "warmup": [
+      {
+        "question": "What is the best way to explain your side?",
+        "options": [
+          "Actually, I think there's been a misunderstanding. I paid on the 28th, but I can show you the receipt.",
+          "That's not my problem.",
+          "You never told me."
+        ],
+        "answer": "Actually, I think there's been a misunderstanding. I paid on the 28th, but I can show you the receipt.",
+        "why": "Explaining calmly and offering evidence solves the problem. Blaming or refusing makes the argument worse."
+      },
+      {
+        "question": "You want to avoid the problem again. What is the best thing to say?",
+        "options": [
+          "How can we make sure this doesn't happen again?",
+          "You should pay the rent from now on.",
+          "Next time do it yourself."
+        ],
+        "answer": "How can we make sure this doesn't happen again?",
+        "why": "A question invites the other person to solve it together. Orders create more conflict."
+      }
+    ],
+    "max_turns": 5,
+    "objectives": [
+      "I can explain my side of a misunderstanding calmly.",
+      "I can show understanding of the other person's feelings.",
+      "I can agree on a plan for the future."
+    ],
+    "phrases": [
+      {
+        "function": "Clarifying",
+        "phrase": "Actually, I think there's been a misunderstanding ..."
+      },
+      {
+        "function": "Showing understanding",
+        "phrase": "I understand why you were worried."
+      },
+      {
+        "function": "Explaining",
+        "phrase": "I paid on the 28th, but I can show you the receipt."
+      },
+      {
+        "function": "Solving together",
+        "phrase": "How can we make sure this doesn't happen again?"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "misunderstanding",
+        "meaning": "a situation where people do not understand each other correctly"
+      },
+      {
+        "word": "rent",
+        "meaning": "money you pay every month to live in a place"
+      },
+      {
+        "word": "landlord",
+        "meaning": "the person who owns the place you rent"
+      },
+      {
+        "word": "receipt",
+        "meaning": "a paper that proves you paid"
+      },
+      {
+        "word": "sort out",
+        "meaning": "solve a problem"
+      }
+    ],
+    "model_dialogue": [
+      {
+        "role": "character",
+        "text": "Hey, can we talk? The landlord said our rent was late this month. I thought you were paying it."
+      },
+      {
+        "role": "learner",
+        "text": "Actually, I think there's been a misunderstanding. I paid on the 28th. I can show you the receipt on my phone."
+      },
+      {
+        "role": "character",
+        "text": "Oh! I didn't know that. Sorry, I was really worried."
+      },
+      {
+        "role": "learner",
+        "text": "I understand why you were worried. How can we make sure this doesn't happen again? Maybe we share a reminder."
+      }
+    ],
+    "tips": [
+      "Use \"Actually, I think there's been a misunderstanding ...\" to correct someone politely.",
+      "Say \"I understand why you ...\" before explaining your side. It lowers the tension."
+    ],
+    "review_checklist": [
+      "I stayed calm and did not blame.",
+      "I explained my side clearly.",
+      "I showed understanding of the other person.",
+      "I agreed on a solution for the future."
+    ]
+  },
+  {
+    "id": "mini-debate",
+    "level": 4,
+    "lesson": 1,
+    "unit_title": "Speaking formally",
+    "cefr": "B2-C1",
+    "place": "Debate hall",
+    "title": "Mini debate",
+    "setting": "debate hall",
+    "character": "debate opponent. Motion: \"University students should be free to use AI for any assignment.\" The learner chooses For or Against in their first turn; take the other side.",
+    "goal": "State a position, support it, and respond to one counter-argument.",
+    "register_note": "Formal; challenge ideas, not people.",
+    "opening_line": "Today's motion: students should be free to use AI for any assignment. Are you for or against, and why?",
+    "hints": [
+      "My main argument is ...",
+      "That may be true, however ...",
+      "For example, ..."
+    ],
+    "warmup": [
+      {
+        "question": "How do you respond to an opponent's argument in a debate?",
+        "options": [
+          "I see why you'd say that; however, the evidence is limited.",
+          "You're totally wrong.",
+          "That's silly."
+        ],
+        "answer": "I see why you'd say that; however, the evidence is limited.",
+        "why": "Formal debate challenges the claim and evidence rather than attacking the person."
+      },
+      {
+        "question": "How should you support a claim?",
+        "options": [
+          "For instance, ...",
+          "Because I said so.",
+          "Everyone knows it."
+        ],
+        "answer": "For instance, ...",
+        "why": "Giving a specific example supports your point with evidence rather than just repeating an opinion."
+      }
+    ],
+    "max_turns": 6,
+    "objectives": [
+      "I can state a clear position on a topic.",
+      "I can support it with a reason or example.",
+      "I can respond to a counter-argument politely."
+    ],
+    "phrases": [
+      {
+        "function": "Stating a position",
+        "phrase": "I am for / against ... because ..."
+      },
+      {
+        "function": "Supporting",
+        "phrase": "For example, ..."
+      },
+      {
+        "function": "Responding",
+        "phrase": "That may be true; however, ..."
+      },
+      {
+        "function": "Concluding",
+        "phrase": "In conclusion, ..."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "motion",
+        "meaning": "the topic of a debate"
+      },
+      {
+        "word": "argument",
+        "meaning": "a reason given to support a position"
+      },
+      {
+        "word": "counter-argument",
+        "meaning": "an argument against another argument"
+      },
+      {
+        "word": "evidence",
+        "meaning": "facts that support a claim"
+      },
+      {
+        "word": "position",
+        "meaning": "your opinion on a topic"
+      }
+    ],
+    "model_dialogue": [
+      {
+        "role": "character",
+        "text": "Today's motion: students should be free to use AI for any assignment. Are you for or against, and why?"
+      },
+      {
+        "role": "learner",
+        "text": "I am against it because students will not develop their own skills. For example, if AI writes every essay, they won't learn to think for themselves."
+      },
+      {
+        "role": "character",
+        "text": "But AI can help students learn faster."
+      },
+      {
+        "role": "learner",
+        "text": "That may be true; however, it should be used as a tool for practice, not for final assignments."
+      }
+    ],
+    "tips": [
+      "State your position in one clear sentence, then give a reason or example.",
+      "Use \"That may be true; however, ...\" to respond to the other side."
+    ],
+    "review_checklist": [
+      "I stated my position clearly.",
+      "I gave a reason or example.",
+      "I responded to a counter-argument.",
+      "I challenged ideas, not people."
+    ]
+  },
+  {
+    "id": "job-interview",
+    "level": 4,
+    "lesson": 2,
+    "unit_title": "Speaking formally",
+    "cefr": "B2-C1",
+    "place": "Interview room",
+    "title": "Job interview panel",
+    "setting": "an interview room for a graduate marketing role",
+    "character": "interview panel member who asks structured questions",
+    "goal": "Introduce yourself, give one clear example of your skills, and ask a thoughtful question about the role.",
+    "register_note": "Formal and confident; use full sentences, specific examples, and polite questions.",
+    "opening_line": "Good morning, thank you for coming in. Could you start by telling us a little about yourself?",
+    "hints": [
+      "I'm currently ...",
+      "For example, during ...",
+      "Could you tell me more about ...?"
+    ],
+    "warmup": [
+      {
+        "question": "What is the best answer to \"tell us about yourself\"?",
+        "options": [
+          "I'm currently studying business, and I've developed strong communication skills through running a student club.",
+          "I'm a student. I need a job.",
+          "It's all in my CV."
+        ],
+        "answer": "I'm currently studying business, and I've developed strong communication skills through running a student club.",
+        "why": "A structured answer connects your background to the role. Short or dismissive answers don't show your skills."
+      },
+      {
+        "question": "What is the best question to ask the panel at the end?",
+        "options": [
+          "Could you tell me more about the training opportunities in this role?",
+          "Do I get the job?",
+          "What does the company do?"
+        ],
+        "answer": "Could you tell me more about the training opportunities in this role?",
+        "why": "A thoughtful question about the role shows interest and preparation. The others are awkward or show you didn't research."
+      }
+    ],
+    "max_turns": 6,
+    "objectives": [
+      "I can introduce myself formally with a clear structure.",
+      "I can give a specific example to support my skills.",
+      "I can ask a thoughtful question about the role."
+    ],
+    "phrases": [
+      {
+        "function": "Introducing yourself",
+        "phrase": "I'm currently ... and I've developed ... through ..."
+      },
+      {
+        "function": "Giving examples",
+        "phrase": "For example, during my internship I ..."
+      },
+      {
+        "function": "Showing motivation",
+        "phrase": "I'm particularly interested in ... because ..."
+      },
+      {
+        "function": "Asking a question",
+        "phrase": "Could you tell me more about ...?"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "CV",
+        "meaning": "a document that lists your education and experience"
+      },
+      {
+        "word": "internship",
+        "meaning": "a short period of work experience"
+      },
+      {
+        "word": "strength",
+        "meaning": "something you are good at"
+      },
+      {
+        "word": "training opportunities",
+        "meaning": "chances to learn new skills at work"
+      },
+      {
+        "word": "graduate role",
+        "meaning": "a job for someone who has just finished university"
+      }
+    ],
+    "model_dialogue": [
+      {
+        "role": "character",
+        "text": "Good morning, thank you for coming in. Could you start by telling us a little about yourself?"
+      },
+      {
+        "role": "learner",
+        "text": "Good morning. I'm currently studying business, and I've developed strong communication skills through running a student club. For example, during my internship I organised a campaign for a local charity."
+      },
+      {
+        "role": "character",
+        "text": "Interesting. Why are you interested in this role?"
+      },
+      {
+        "role": "learner",
+        "text": "I'm particularly interested in the role because it combines marketing with data analysis. Could you tell me more about the training opportunities?"
+      }
+    ],
+    "tips": [
+      "Use the structure \"Currently ... + example ...\" to answer \"tell us about yourself\".",
+      "Prepare one question to ask the panel. It shows genuine interest."
+    ],
+    "review_checklist": [
+      "I introduced myself formally and clearly.",
+      "I gave a specific example.",
+      "I explained my motivation for the role.",
+      "I asked a thoughtful question."
+    ]
+  },
+  {
+    "id": "proposal-pitch",
+    "level": 4,
+    "lesson": 3,
+    "unit_title": "Speaking formally",
+    "cefr": "B2-C1",
+    "place": "Board room",
+    "title": "Pitching a proposal",
+    "setting": "a student union board meeting",
+    "character": "sceptical board member who questions every proposal",
+    "goal": "Present a proposal clearly, justify it with reasons, and respond to one objection.",
+    "register_note": "Formal and persuasive; be structured and back claims with reasons.",
+    "opening_line": "You have three minutes. What is your proposal, and why should we fund it?",
+    "hints": [
+      "Our proposal is to ...",
+      "The main reason is ...",
+      "That's a fair concern, however ..."
+    ],
+    "warmup": [
+      {
+        "question": "What is the best way to start a pitch?",
+        "options": [
+          "Our proposal is to open a free study space in the library basement.",
+          "We have a cool idea.",
+          "You should give us money."
+        ],
+        "answer": "Our proposal is to open a free study space in the library basement.",
+        "why": "A clear statement of the proposal and its purpose answers the board's question directly."
+      },
+      {
+        "question": "A board member raises a concern. What is the best response?",
+        "options": [
+          "That's a fair concern; however, we have already found two staff members to volunteer.",
+          "You're wrong.",
+          "That's not important."
+        ],
+        "answer": "That's a fair concern; however, we have already found two staff members to volunteer.",
+        "why": "Acknowledging the concern and answering with evidence sounds confident and respectful."
+      }
+    ],
+    "max_turns": 6,
+    "objectives": [
+      "I can state a proposal clearly and concisely.",
+      "I can justify it with reasons and evidence.",
+      "I can respond to an objection politely and persuasively."
+    ],
+    "phrases": [
+      {
+        "function": "Stating the proposal",
+        "phrase": "Our proposal is to ..."
+      },
+      {
+        "function": "Giving reasons",
+        "phrase": "The main reason is ..."
+      },
+      {
+        "function": "Responding to objections",
+        "phrase": "That's a fair concern; however, ..."
+      },
+      {
+        "function": "Closing",
+        "phrase": "In summary, we are asking for ..."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "proposal",
+        "meaning": "a formal plan or suggestion"
+      },
+      {
+        "word": "fund",
+        "meaning": "pay for something"
+      },
+      {
+        "word": "objection",
+        "meaning": "a reason against a plan"
+      },
+      {
+        "word": "evidence",
+        "meaning": "facts that show something is true"
+      },
+      {
+        "word": "budget",
+        "meaning": "the money available for a plan"
+      }
+    ],
+    "model_dialogue": [
+      {
+        "role": "character",
+        "text": "You have three minutes. What is your proposal, and why should we fund it?"
+      },
+      {
+        "role": "learner",
+        "text": "Our proposal is to open a free study space in the library basement. The main reason is that the library is full during exam weeks, and students need quiet places to work."
+      },
+      {
+        "role": "character",
+        "text": "It sounds expensive. Who will run it?"
+      },
+      {
+        "role": "learner",
+        "text": "That's a fair concern; however, we have already found two staff members to volunteer. In summary, we are asking for a small budget for furniture and lights."
+      }
+    ],
+    "tips": [
+      "Open with a one-sentence statement of your proposal.",
+      "When challenged, use \"That's a fair concern; however, ...\" and answer with evidence."
+    ],
+    "review_checklist": [
+      "I stated my proposal clearly.",
+      "I gave at least one strong reason.",
+      "I responded to an objection politely.",
+      "I closed with a clear ask."
+    ]
+  },
+  {
+    "id": "seminar-challenge",
+    "level": 4,
+    "lesson": 4,
+    "unit_title": "Speaking formally",
+    "cefr": "B2-C1",
+    "place": "Seminar room",
+    "title": "Challenging an argument in a seminar",
+    "setting": "a university seminar room",
+    "character": "seminar leader who has just presented a claim and invites questions",
+    "goal": "Challenge a claim politely, give a reason or example, and respond to the speaker's reply.",
+    "register_note": "Formal academic; question the evidence, not the person, and stay calm.",
+    "opening_line": "So, my argument is that online lectures are just as effective as in-person ones. Does anyone want to challenge that?",
+    "hints": [
+      "I see your point, but I'm not sure ...",
+      "Could you clarify ...?",
+      "That may be true, however ..."
+    ],
+    "warmup": [
+      {
+        "question": "What is the best way to challenge an idea politely?",
+        "options": [
+          "I see your point, but I'm not sure the evidence supports it for practical subjects.",
+          "That's nonsense.",
+          "You're wrong."
+        ],
+        "answer": "I see your point, but I'm not sure the evidence supports it for practical subjects.",
+        "why": "Acknowledging the point and challenging the evidence is academic and respectful. Personal attacks are not."
+      },
+      {
+        "question": "You don't understand a term the speaker used. What is the best question?",
+        "options": [
+          "Could you clarify what you mean by \"effective\"?",
+          "What?",
+          "That doesn't make sense."
+        ],
+        "answer": "Could you clarify what you mean by \"effective\"?",
+        "why": "\"Could you clarify ...?\" is a polite way to ask for a definition in a seminar."
+      }
+    ],
+    "max_turns": 6,
+    "objectives": [
+      "I can challenge an idea politely without attacking the speaker.",
+      "I can give a reason or example to support my challenge.",
+      "I can ask for clarification and respond to the speaker's reply."
+    ],
+    "phrases": [
+      {
+        "function": "Challenging politely",
+        "phrase": "I see your point, but I'm not sure ..."
+      },
+      {
+        "function": "Asking for clarification",
+        "phrase": "Could you clarify what you mean by ...?"
+      },
+      {
+        "function": "Giving evidence",
+        "phrase": "For example, in my experience ..."
+      },
+      {
+        "function": "Responding",
+        "phrase": "That may be true; however, ..."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "claim",
+        "meaning": "a statement that something is true"
+      },
+      {
+        "word": "evidence",
+        "meaning": "facts or examples that support a claim"
+      },
+      {
+        "word": "clarify",
+        "meaning": "explain something more clearly"
+      },
+      {
+        "word": "assumption",
+        "meaning": "something accepted as true without proof"
+      },
+      {
+        "word": "counter-argument",
+        "meaning": "an argument against another argument"
+      }
+    ],
+    "model_dialogue": [
+      {
+        "role": "character",
+        "text": "So, my argument is that online lectures are just as effective as in-person ones. Does anyone want to challenge that?"
+      },
+      {
+        "role": "learner",
+        "text": "I see your point, but I'm not sure the evidence supports it for practical subjects. Could you clarify what you mean by \"effective\"?"
+      },
+      {
+        "role": "character",
+        "text": "I mean students get the same exam results. But you're right, it may depend on the subject."
+      },
+      {
+        "role": "learner",
+        "text": "That may be true; however, for example, in my lab course we need to use equipment together, so online classes can't replace that."
+      }
+    ],
+    "tips": [
+      "Use \"I see your point, but ...\" before your challenge. It keeps the discussion civil.",
+      "Ask \"Could you clarify ...?\" when a term is unclear instead of saying the idea is wrong."
+    ],
+    "review_checklist": [
+      "I acknowledged the claim before challenging it.",
+      "I asked for clarification or gave a reason.",
+      "I used an example to support my point.",
+      "I stayed calm when the speaker replied."
+    ]
+  }
+]

@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <title>Speaking Studio · Virtual Role-Play Simulator</title>
+  <link rel="stylesheet" href="fonts.css?v=7">
+  <link rel="stylesheet" href="style.css?v=9">
+</head>
+<body>
+  <div class="bloom" aria-hidden="true">
+    <span class="bloom-a"></span>
+    <span class="bloom-b"></span>
+    <span class="bloom-c"></span>
+  </div>
+
+  <header class="topbar" aria-label="Site header">
+    <div class="topbar-in">
+      <a class="brand" href="#/" data-route-link>
+        <span class="brand-mark" aria-hidden="true"></span>
+        Speaking Studio
+      </a>
+      <nav class="topnav" aria-label="Main navigation">
+        <a href="#/" data-route-link>Home</a>
+        <a href="#/lessons" data-route-link>Lessons</a>
+        <a href="#demo" data-route-link>Try it</a>
+      </nav>
+      <span class="topbar-tag">A2-C1 · 18+</span>
+    </div>
+  </header>
+
+  <main class="shell">
+    <!-- ============================== LANDING ============================== -->
+    <section id="home-view" class="view" aria-labelledby="app-title">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span>Speaking practice for adult learners</p>
+          <h1 id="app-title" class="display">Say it the way you <em>mean</em> it.</h1>
+          <p class="hero-lead">
+            Short role-plays with an AI character: ordering coffee, asking a lecturer for
+            more time, winning a debate. You get kind, specific feedback on what you said
+            and how it landed.
+          </p>
+          <div class="hero-actions">
+            <button id="start-course-btn" type="button" class="btn btn-ink">Start with Lesson 1</button>
+            <a class="btn btn-ghost" href="#/lessons" data-route-link>See all 16 lessons</a>
+          </div>
+          <dl class="hero-facts" id="hero-stats"></dl>
+        </div>
+
+        <div class="hero-stage" aria-label="Dream-glass sphere phrase preview">
+          <div class="hero-panel" aria-hidden="true"></div>
+          <div class="stage-shadow" aria-hidden="true"></div>
+          <p class="glass-hint"><span class="glass-hint-dot" aria-hidden="true"></span>Drag anywhere to find out. Move it inside the box to keep it stationary</p>
+        </div>
+      </section>
+
+      <section class="band" id="how-it-works" aria-labelledby="steps-heading">
+        <div class="band-head">
+          <p class="kicker">How it works</p>
+          <h2 id="steps-heading" class="h2">Four steps, one good habit.</h2>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-no">01</span>
+            <h3>Learn the phrases</h3>
+            <p>A short model dialogue, useful phrases and key vocabulary for the situation.</p>
+          </li>
+          <li class="step">
+            <span class="step-no">02</span>
+            <h3>Warm up</h3>
+            <p>Two quick questions, with an explanation of why the best phrase works.</p>
+          </li>
+          <li class="step">
+            <span class="step-no">03</span>
+            <h3>Role-play</h3>
+            <p>Talk with the AI character by voice, or type, for four to six turns.</p>
+          </li>
+          <li class="step">
+            <span class="step-no">04</span>
+            <h3>Feedback &amp; retry</h3>
+            <p>What worked, one thing to improve, a better phrase, and a session report.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="band" id="lp-units" aria-labelledby="units-heading">
+        <div class="band-head band-head-split">
+          <div>
+            <p class="kicker">The lessons</p>
+            <h2 id="units-heading" class="h2">Four units, sixteen scenes.</h2>
+            <p class="band-lead">Every level is open. Start where you'll be stretched, not sunk.</p>
+          </div>
+          <a class="btn btn-ghost" href="#/lessons" data-route-link>Open the lesson library →</a>
+        </div>
+
+        <div id="lp-unit-tabs" class="unit-tabs" role="tablist" aria-label="Units"></div>
+        <div id="lp-unit-panel" class="unit-panel" aria-live="polite"></div>
+
+        <div class="unit-pager">
+          <button id="lp-prev-btn" type="button" class="btn btn-ghost btn-sm">← Previous unit</button>
+          <span id="lp-pager-status" class="pager-status"></span>
+          <button id="lp-next-btn" type="button" class="btn btn-ghost btn-sm">Next unit →</button>
+        </div>
+      </section>
+
+      <section class="band" id="demo" aria-labelledby="demo-heading">
+        <div class="band-head">
+          <p class="kicker">Try it now</p>
+          <h2 id="demo-heading" class="h2">Pick a reply. See how it lands.</h2>
+          <p class="band-lead">The same reply can be right, pushy or plain rude. Tap one and watch the register reading. No account, no microphone.</p>
+        </div>
+        <div class="demo-grid">
+          <div class="card demo-card">
+            <p class="demo-who"><span class="dot"></span>Server · a busy cafe</p>
+            <p class="demo-say">“Hi there! What can I get for you today?”</p>
+            <div id="lp-demo-choices" class="demo-choices"></div>
+            <button id="lp-demo-reset" type="button" class="btn btn-ghost btn-sm demo-reset">Reset</button>
+          </div>
+          <div class="card demo-card demo-result">
+            <p id="lp-demo-verdict" class="demo-verdict">Your reply appears here…</p>
+            <div class="demo-meter-row">
+              <span class="stage-label">Register</span>
+              <span id="lp-demo-meter" class="meter" aria-hidden="true"></span>
+            </div>
+            <p id="lp-demo-feedback" class="demo-feedback"></p>
+          </div>
+        </div>
+      </section>
+
+      <aside class="notice" aria-label="Microphone and privacy notice">
+        <h2>Before you start</h2>
+        <p>You will need a microphone to speak, or you can type your replies instead.</p>
+        <p>
+          Your recordings are sent to Google Gemini to create replies. Google may use
+          free-tier data to improve its products. Do not say names, phone numbers or
+          other personal details. For ages 18+.
+        </p>
+      </aside>
+
+      <footer class="site-foot">
+        <p><strong>Speaking Studio</strong> · Virtual Role-Play Simulator · university group project</p>
+        <p>No account. Nothing is saved on the server. Your history stays in this browser tab.</p>
+      </footer>
+    </section>
+
+    <!-- ============================== LESSON LIBRARY ============================== -->
+    <section id="library-view" class="view hidden" aria-labelledby="library-title">
+      <header class="page-head">
+        <p class="kicker">Lesson library</p>
+        <h1 id="library-title" class="display-2">Sixteen scenes, four units.</h1>
+        <p class="page-lead">Every lesson is a complete loop: phrases, warm-up, role-play, report. Pick one that fits your level, or just the one that sounds fun.</p>
+      </header>
+      <div id="library-units" class="library-units"></div>
+    </section>
+
+    <!-- ============================== LESSON MATERIALS ============================== -->
+    <section id="lesson-view" class="view hidden" aria-labelledby="lesson-title">
+      <div class="crumbs">
+        <a href="#/" data-route-link>Home</a><span>/</span>
+        <a href="#/lessons" data-route-link>Lessons</a><span>/</span>
+        <span id="lesson-crumb"></span>
+      </div>
+
+      <header class="page-head lesson-head">
+        <div class="lesson-head-main">
+          <p id="lesson-meta" class="kicker"></p>
+          <h1 id="lesson-title" class="display-2"></h1>
+          <p id="lesson-situation" class="page-lead"></p>
+          <p id="lesson-goal" class="goal-pill"></p>
+        </div>
+        <div class="lesson-cta">
+          <span id="lesson-time" class="lesson-time"></span>
+          <button id="lesson-warmup-btn" type="button" class="btn btn-ink btn-lg">Start warm-up →</button>
+          <button id="lesson-next-btn" type="button" class="btn btn-ghost btn-sm hidden">Next lesson →</button>
+        </div>
+      </header>
+
+      <div class="lesson-grid">
+        <div class="lesson-main">
+          <section class="card" aria-labelledby="lesson-objectives-heading">
+            <h2 id="lesson-objectives-heading" class="card-title">By the end of this lesson you can…</h2>
+            <ul id="lesson-objectives" class="tick-list"></ul>
+          </section>
+
+          <section class="card" aria-labelledby="lesson-phrases-heading">
+            <h2 id="lesson-phrases-heading" class="card-title">Useful phrases</h2>
+            <div id="lesson-phrases" class="phrase-bank"></div>
+          </section>
+
+          <section class="card" aria-labelledby="lesson-dialogue-heading">
+            <h2 id="lesson-dialogue-heading" class="card-title">Model dialogue</h2>
+            <p class="card-note">Read it once, then say your lines out loud.</p>
+            <div id="lesson-dialogue" class="model-dialogue"></div>
+          </section>
+        </div>
+
+        <aside class="lesson-side">
+          <section class="card" aria-labelledby="lesson-vocab-heading">
+            <h2 id="lesson-vocab-heading" class="card-title">Key vocabulary</h2>
+            <dl id="lesson-vocabulary" class="vocab-list"></dl>
+          </section>
+
+          <section class="card card-tint" aria-labelledby="lesson-tips-heading">
+            <h2 id="lesson-tips-heading" class="card-title">Tips</h2>
+            <ul id="lesson-tips" class="tip-list"></ul>
+          </section>
+
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============================== WARM-UP ============================== -->
+    <section id="warmup-view" class="view hidden" aria-labelledby="warmup-title">
+      <div class="crumbs">
+        <a href="#/" data-route-link>Home</a><span>/</span>
+        <a href="#/lessons" data-route-link>Lessons</a><span>/</span>
+        <a id="warmup-crumb-link" href="#/" data-route-link>Lesson</a><span>/</span>
+        <span>Warm-up</span>
+      </div>
+
+      <header class="page-head">
+        <p id="warmup-meta" class="kicker"></p>
+        <h1 id="warmup-title" class="display-2"></h1>
+        <p id="warmup-situation" class="page-lead"></p>
+      </header>
+
+      <nav class="progress" aria-label="Lesson steps">
+        <button type="button" class="progress-step is-done" data-step="materials">Materials</button>
+        <button type="button" class="progress-step is-now" data-step="warmup" aria-current="step">Warm-up</button>
+        <button type="button" class="progress-step" data-step="play">Role-play</button>
+        <button type="button" class="progress-step" data-step="report">Report</button>
+      </nav>
+
+
+      <div id="warmup-questions" class="warmup-questions"></div>
+
+      <div class="view-actions">
+        <button id="warmup-back-btn" type="button" class="btn btn-ghost">← Back to materials</button>
+        <button id="start-roleplay-btn" type="button" class="btn btn-ink">Start role-play →</button>
+      </div>
+    </section>
+
+    <!-- ============================== ROLE-PLAY ============================== -->
+    <section id="roleplay-view" class="view hidden" aria-labelledby="roleplay-title">
+      <div class="rp-head">
+        <div class="rp-head-left">
+          <p id="roleplay-meta" class="kicker"></p>
+          <h1 id="roleplay-title" class="h2"></h1>
+          <p id="roleplay-goal" class="rp-goal"></p>
+        </div>
+        <div class="rp-head-right">
+          <span id="turn-counter" class="turn-pill">Turn 0 of 4</span>
+          <button id="back-home-btn" type="button" class="btn btn-ghost btn-sm">Leave</button>
+        </div>
+      </div>
+
+      <nav class="progress" aria-label="Lesson steps">
+        <button type="button" class="progress-step is-done" data-step="materials">Materials</button>
+        <button type="button" class="progress-step is-done" data-step="warmup">Warm-up</button>
+        <button type="button" class="progress-step is-now" data-step="play" aria-current="step">Role-play</button>
+        <button type="button" class="progress-step" data-step="report">Report</button>
+      </nav>
+
+
+      <div class="rp-toolbar">
+        <button id="hint-btn" type="button" class="btn btn-ghost btn-sm" aria-expanded="false">Useful phrases</button>
+        <button id="toggle-text-btn" type="button" class="btn btn-ghost btn-sm" aria-pressed="true">Hide text</button>
+        <button id="finish-btn" type="button" class="btn btn-ink btn-sm" disabled>Finish &amp; get report</button>
+      </div>
+
+      <aside id="hints-box" class="hints hidden" aria-label="Useful phrases">
+        <h2>Useful phrases</h2>
+        <ul id="hints-list"></ul>
+      </aside>
+
+      <div class="chat-wrap">
+        <div id="chat-log" class="chat-log" aria-live="polite"></div>
+
+        <p id="roleplay-error" class="error-box hidden" role="alert"></p>
+
+        <div class="composer">
+          <div class="composer-status">
+            <p id="roleplay-status" class="status-line" role="status">Ready</p>
+            <p id="record-timer" class="record-timer hidden" aria-live="off">0:00 / 1:00</p>
+          </div>
+          <div class="recorder-controls">
+            <button id="record-btn" type="button" class="btn-record">Record your reply</button>
+            <button id="toggle-type-btn" type="button" class="btn btn-ghost">Type instead</button>
+          </div>
+          <form id="text-turn-form" class="text-turn-form hidden">
+            <label for="text-input" class="sr-only">Type your reply</label>
+            <textarea id="text-input" rows="2" maxlength="500" placeholder="Type what you would say…" required></textarea>
+            <button id="send-text-btn" type="submit" class="btn btn-ink">Send</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== REPORT ============================== -->
+    <section id="report-view" class="view hidden" aria-labelledby="report-title">
+      <div class="crumbs">
+        <a href="#/" data-route-link>Home</a><span>/</span>
+        <a href="#/lessons" data-route-link>Lessons</a><span>/</span>
+        <span>Report</span>
+      </div>
+
+      <header class="page-head">
+        <p id="report-meta" class="kicker"></p>
+        <h1 id="report-title" class="display-2">Session report</h1>
+        <p id="report-summary" class="page-lead"></p>
+      </header>
+
+      <nav class="progress" aria-label="Lesson steps">
+        <button type="button" class="progress-step is-done" data-step="materials">Materials</button>
+        <button type="button" class="progress-step is-done" data-step="warmup">Warm-up</button>
+        <button type="button" class="progress-step is-done" data-step="play">Role-play</button>
+        <button type="button" class="progress-step is-now" data-step="report" aria-current="step">Report</button>
+      </nav>
+
+
+      <p id="report-previous" class="previous-attempt hidden"></p>
+
+      <div id="report-scores" class="scores-grid"></div>
+
+      <div class="report-panels">
+        <section class="card" aria-labelledby="strengths-heading">
+          <h2 id="strengths-heading" class="card-title">What worked</h2>
+          <ul id="report-strengths" class="tick-list"></ul>
+        </section>
+        <section class="card card-tint" aria-labelledby="next-steps-heading">
+          <h2 id="next-steps-heading" class="card-title">Next steps</h2>
+          <ul id="report-next-steps" class="tip-list"></ul>
+        </section>
+      </div>
+
+      <section class="card self-check-panel" aria-labelledby="self-check-heading">
+        <h2 id="self-check-heading" class="card-title">Self-check</h2>
+        <p class="card-note">Tick the things you did in this attempt.</p>
+        <div id="report-self-check" class="self-check-list"></div>
+      </section>
+
+      <div class="view-actions report-actions">
+        <a id="report-materials-link" class="btn btn-ghost" href="#/">Lesson materials</a>
+        <button id="choose-level-btn" type="button" class="btn btn-ghost">Choose another lesson</button>
+        <button id="try-again-btn" type="button" class="btn btn-ink">Try this lesson again</button>
+      </div>
+    </section>
+  </main>
+
+  <div id="glass-layer" class="glass-layer hidden" aria-hidden="true"></div>
+
+  <script src="app.js?v=18"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+google-genai>=2.25.0
+python-multipart
+python-dotenv
+gTTS
+av
